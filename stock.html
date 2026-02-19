@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="header-content">
+        <div class="logo">📊 Stock Market Dashboard</div>
+        <div class="market-status">
+            <span class="status-dot"></span>
+            <span>Market Open</span>
+            <span id="currentTime"></span>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="tabs">
+        <button class="tab active" onclick="filterStocks('all', event)">All</button>
+        <button class="tab" onclick="filterStocks('tech', event)">Tech</button>
+        <button class="tab" onclick="filterStocks('finance', event)">Finance</button>
+        <button class="tab" onclick="filterStocks('healthcare', event)">Healthcare</button>
+    </div>
+
+    <div class="stocks-grid" id="stocksGrid"></div>
+
+    <div class="watchlist">
+        <h2>My Watchlist</h2>
+        <div id="watchlistItems"></div>
+        <button class="btn-add" onclick="addToWatchlist()">+ Add Stock</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
